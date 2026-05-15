@@ -1,0 +1,52 @@
+{
+  "coffees": [
+    {
+      "id": 1,
+      "name": "Cappuccino",
+      "description": "Café cremoso com leite vaporizado.",
+      "price": 14.90,
+      "imageUrl": "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+      "category": "Tradicional"
+    },
+    {
+      "id": 2,
+      "name": "Latte",
+      "description": "Espresso suave com bastante leite.",
+      "price": 16.50,
+      "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+      "category": "Tradicional"
+    },
+    {
+      "id": 3,
+      "name": "Mocha",
+      "description": "Mistura de café com chocolate.",
+      "price": 18.90,
+      "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+      "category": "Especial"
+    },
+    {
+      "id": 4,
+      "name": "Cold Brew",
+      "description": "Café gelado preparado lentamente.",
+      "price": 19.90,
+      "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735",
+      "category": "Gelado"
+    },
+    {
+      "id": 5,
+      "name": "Espresso",
+      "description": "Café forte e intenso.",
+      "price": 9.90,
+      "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd",
+      "category": "Tradicional"
+    },
+    {
+      "id": 6,
+      "name": "Caramel Macchiato",
+      "description": "Café com leite e calda de caramelo.",
+      "price": 21.90,
+      "imageUrl": "https://images.unsplash.com/photo-1494314671902-399b18174975",
+      "category": "Especial"
+    }
+  ]
+}
