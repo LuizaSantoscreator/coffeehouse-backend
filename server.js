@@ -1,27 +1,29 @@
 const jsonServer =
-    require('json-server');
+  require('json-server');
 
 const server =
-    jsonServer.create();
+  jsonServer.create();
 
 const router =
-    jsonServer.router('db.json');
+  jsonServer.router('db.json');
 
 const middlewares =
-    jsonServer.defaults();
+  jsonServer.defaults();
 
-const PORT =
-    process.env.PORT || 3000;
+const port =
+  process.env.PORT || 3000;
 
 server.use(middlewares);
 
-server.use(jsonServer.bodyParser);
+server.use(
+  jsonServer.bodyParser
+);
 
 server.use(router);
 
-server.listen(PORT, () => {
+server.listen(port, () => {
 
   console.log(
-    `Servidor rodando na porta ${PORT}`
+    `Servidor rodando na porta ${port}`
   );
 });
